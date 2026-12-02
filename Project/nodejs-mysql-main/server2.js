@@ -38,7 +38,7 @@ app.get(`/${tableName}`, (req, res) => {
 // test connection
 db.connect((err) => {
   if (err) throw err;
-  console.log("Connected to database!");
+  console.log("Connected to postgres db2 database!");
 });
 
 // Start the server
