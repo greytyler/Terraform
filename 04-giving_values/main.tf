@@ -8,6 +8,6 @@ terraform {
 }
 
 resource "local_file" "example1" {
-  filename = "${path.module}/${var.filename}.txt"
+  filename = "${path.module/moq1}/${var.filename}.txt"
   content  = "demo quantero"
 }
